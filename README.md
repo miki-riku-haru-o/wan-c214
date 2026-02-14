@@ -1,10 +1,7 @@
-﻿# Wan Concierge Prototype
+# wan-c214
 
-Streamlit app for dog care support.
+## ワンコンv.1
 
-## Run locally
+[ワンコンv.1 を開く](https://mitoujr-haruto.streamlit.app/)
 
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+上のリンクからアプリへ移動できます。
